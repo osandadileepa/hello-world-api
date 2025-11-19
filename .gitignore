@@ -1,0 +1,46 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+*.wasm
+*.o
+*.mod
+
+# Test binary, generated with go test -c
+*.test
+
+# Output of the go coverage tool, specifically when using -o
+*.out
+
+# Dependency directories (gomodules)
+vendor/
+
+# Go build cache
+.cache/go-build/
+
+# Editor-specific files
+.idea/
+.vscode/
+*.swp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Environment variables and configuration files
+.env
+.env.*
+config.local.json
+*.log
+
+# Database files (if not managed by migration tools and meant to be local)
+*.db
+*.sqlite3
+
+# Docker-related files (if not part of the main project setup)
+docker-compose.override.yml
+.dockerignore
+
+# Any other specific temporary or generated files
+tmp/
